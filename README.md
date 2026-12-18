@@ -1,5 +1,7 @@
 # phil/text-diff-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/text-diff-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/text-diff-bundle)
+
 **What changed between two versions, shown in a template and walked through change by change.**
 
 phil/text-diff-bundle brings `phil/text-diff` into a Symfony application. It registers the differ with the bound of
@@ -69,7 +71,7 @@ composer require phil/text-diff-bundle
 
 ## Requirements
 
-PHP 8.5 or later, `phil/text-diff`, `phil/ujo`, and the Symfony 8.2 components Config and DependencyInjection.
+PHP 8.5 or later, `phil/text-diff`, `phil/ujo`, and the Symfony 8.2.2 components Config and DependencyInjection.
 `twig/twig` for the filters, `symfony/stimulus-bundle` and `symfony/asset-mapper` for the controller and the
 stylesheet, `phil/ujo-bundle` for the application's block types, `symfony/html-sanitizer` for HTML a template does not
 mark safe — each only when used.
